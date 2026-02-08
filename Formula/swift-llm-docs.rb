@@ -1,13 +1,13 @@
 class SwiftLlmDocs < Formula
   desc "Generate LLM-friendly Markdown documentation from Swift package dependencies"
   homepage "https://github.com/unbtbl/swift-llm-docs"
-  version "0.1.0"
+  version "0.1.1"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/unbtbl/swift-llm-docs/releases/download/v0.1.0/swift-llm-docs-macos-arm64.tar.gz"
-      sha256 "541bc4c827eb0ad2d7518acda06ed814d924699b37a15b6e0594a091e5ffb35e"
+      url "https://github.com/unbtbl/swift-llm-docs/releases/download/v0.1.1/swift-llm-docs-macos-arm64.tar.gz"
+      sha256 "0afb30b41ffbb898d60e00f2bbb934faac4be51d1f78eede305b6937b8d44dcc"
     end
   end
 
