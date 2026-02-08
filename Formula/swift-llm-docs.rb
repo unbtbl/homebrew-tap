@@ -7,7 +7,7 @@ class SwiftLlmDocs < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/unbtbl/swift-llm-docs/releases/download/v0.1.0/swift-llm-docs-macos-arm64.tar.gz"
-      sha256 "PLACEHOLDER"
+      sha256 "541bc4c827eb0ad2d7518acda06ed814d924699b37a15b6e0594a091e5ffb35e"
     end
   end
 
